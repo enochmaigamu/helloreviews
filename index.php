@@ -271,7 +271,7 @@
     <div class="nav-actions">
       <button class="icon-btn" id="refreshBtn" aria-label="Refresh reviews" title="Refresh reviews from server"><i class="fa-solid fa-rotate"></i></button>
       <button class="icon-btn" id="theme" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
-      <button class="btn" onclick="openForm()"><i class="fa-solid fa-pen"></i> Rate Any Product you have used Before</button>
+      <button class="btn" onclick="openForm()"><i class="fa-solid fa-pen"></i> Add Rating</button>
     </div>
   </nav>
 
